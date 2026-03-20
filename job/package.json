@@ -1,0 +1,21 @@
+{
+  "name": "metal-price-job",
+  "version": "1.0.0",
+  "description": "Metal Price Live System — Price Fetch Job (standalone, no HTTP port)",
+  "main": "priceJob.js",
+  "scripts": {
+    "start": "node priceJob.js",
+    "dev": "nodemon priceJob.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.5",
+    "dotenv": "^16.4.5",
+    "ioredis": "^5.3.2",
+    "mysql2": "^3.6.5",
+    "node-cron": "^3.0.3",
+    "winston": "^3.19.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
